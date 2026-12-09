@@ -17,9 +17,9 @@ Here are the five steps one of those projects actually went through.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://simonshi-stu.github.io/ai-study/"><img src="./assets/shots/ai-study.jpg" alt="AI Study home page"/></a>
-      <b><a href="https://simonshi-stu.github.io/ai-study/">AI Study</a></b><br/>
-      639 AI exam questions turned into 137 illustrated knowledge cards. In Chinese.
+      <a href="https://simonshi-stu.github.io/huawei-ai-exam-notes/"><img src="./assets/shots/huawei-ai-exam-notes.jpg" alt="Huawei AI Exam Notes home page"/></a>
+      <b><a href="https://simonshi-stu.github.io/huawei-ai-exam-notes/">Huawei AI Exam Notes</a></b><br/>
+      639 Huawei AI exam questions turned into 137 illustrated knowledge cards, with an online quiz. In Chinese.
     </td>
     <td width="50%" valign="top">
       <a href="https://simonshi-stu.github.io/database-learning-lab/"><img src="./assets/shots/database-learning-lab.jpg" alt="Database Learning Lab home page"/></a>

@@ -17,9 +17,9 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://simonshi-stu.github.io/ai-study/"><img src="./assets/shots/ai-study.jpg" alt="AI 学习站首页"/></a>
-      <b><a href="https://simonshi-stu.github.io/ai-study/">AI 学习站</a></b><br/>
-      639 道 AI 机考选择题，整理成 137 张带图的知识卡。
+      <a href="https://simonshi-stu.github.io/huawei-ai-exam-notes/"><img src="./assets/shots/huawei-ai-exam-notes.jpg" alt="华为 AI 机考知识卡首页"/></a>
+      <b><a href="https://simonshi-stu.github.io/huawei-ai-exam-notes/">华为 AI 机考知识卡</a></b><br/>
+      639 道华为 AI 机考选择题，整理成 137 张带图的知识卡，可在线刷题、复习错题。
     </td>
     <td width="50%" valign="top">
       <a href="https://simonshi-stu.github.io/database-learning-lab/"><img src="./assets/shots/database-learning-lab.jpg" alt="数据库学习实验室首页"/></a>
