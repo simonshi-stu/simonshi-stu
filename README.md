@@ -53,7 +53,7 @@
 
 | 方向 | 仓库 |
 |---|---|
-| AI 应用 | [从零写 GPT](https://github.com/simonshi-stu/neetcode-gpt) · [个人商家内容助手](https://github.com/simonshi-stu/E-commerce-Content-and-Operations-Assistant-Agent-for-Individual-Merchants) |
+| AI 应用 | [从零写 GPT](https://github.com/simonshi-stu/neetcode-gpt) |
 | 研究 | [LLM 用户模拟](https://github.com/simonshi-stu/llm-user-simulation-agent) · [独立评测工具](https://github.com/simonshi-stu/amazon-instruments-evaluation-agent) |
 | 后端系统 | [Commerce Ledger](https://github.com/simonshi-stu/commerce-ledger) · [酒店分房实验台](https://github.com/simonshi-stu/hotel-reservation-lab) |
 | 数据 | [UIUC 课程数据看板](https://github.com/simonshi-stu/University-Assistant-Retention) |

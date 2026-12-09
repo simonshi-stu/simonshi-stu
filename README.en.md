@@ -53,7 +53,7 @@ Here are the five steps one of those projects actually went through.
 
 | Area | Repositories |
 |---|---|
-| AI applications | [GPT from scratch](https://github.com/simonshi-stu/neetcode-gpt) · [Merchant content assistant](https://github.com/simonshi-stu/E-commerce-Content-and-Operations-Assistant-Agent-for-Individual-Merchants) |
+| AI applications | [GPT from scratch](https://github.com/simonshi-stu/neetcode-gpt) |
 | Research | [LLM user simulation](https://github.com/simonshi-stu/llm-user-simulation-agent) · [Independent evaluation tools](https://github.com/simonshi-stu/amazon-instruments-evaluation-agent) |
 | Backend | [Commerce Ledger](https://github.com/simonshi-stu/commerce-ledger) · [Hotel Reservation Lab](https://github.com/simonshi-stu/hotel-reservation-lab) |
 | Data | [UIUC course data dashboard](https://github.com/simonshi-stu/University-Assistant-Retention) |
