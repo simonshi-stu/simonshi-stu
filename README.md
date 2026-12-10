@@ -56,7 +56,7 @@
 | AI 应用 | [从零写 GPT](https://github.com/simonshi-stu/neetcode-gpt) |
 | 研究 | [LLM 用户模拟](https://github.com/simonshi-stu/llm-user-simulation-agent) · [独立评测工具](https://github.com/simonshi-stu/amazon-instruments-evaluation-agent) |
 | 后端系统 | [Commerce Ledger](https://github.com/simonshi-stu/commerce-ledger) · [酒店分房实验台](https://github.com/simonshi-stu/hotel-reservation-lab) |
-| 数据 | [UIUC 课程数据看板](https://github.com/simonshi-stu/University-Assistant-Retention) |
+| 数据 | [UIUC 课程数据看板](https://github.com/simonshi-stu/University-Assistant-Retention) · [订单与退款数据湖](https://github.com/simonshi-stu/order-refund-lakehouse) |
 
 ## 三条规矩
 
