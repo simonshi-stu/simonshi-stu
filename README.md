@@ -24,14 +24,14 @@
     <td width="50%" valign="top">
       <a href="https://simonshi-stu.github.io/database-learning-lab/"><img src="./assets/shots/database-learning-lab.jpg" alt="数据库学习实验室首页"/></a>
       <b><a href="https://simonshi-stu.github.io/database-learning-lab/">数据库学习实验室</a></b><br/>
-      45 关交互课程，从零学 SQL、事务、并发和索引。
+      45 关交互课程，从零学 SQL、事务、并发和索引，前 15 关可在线做。
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://simonshi-stu.github.io/leetcode-hot100-visual-guide/"><img src="./assets/shots/leetcode-hot100-visual-guide.jpg" alt="算法图解首页"/></a>
       <b><a href="https://simonshi-stu.github.io/leetcode-hot100-visual-guide/">算法图解 Hot 100</a></b><br/>
-      88 道题的可视化题解，866 个状态帧，可以一步一步播放。
+      Hot 100 全部 100 道的可视化题解，可以一步一步播放，每题附我的通过代码和复杂度分析。
     </td>
     <td width="50%" valign="top">
       <a href="https://simonshi-stu.github.io/openchamber-application-hud/"><img src="./assets/shots/openchamber-application-hud.jpg" alt="OpenChamber Application HUD 页面"/></a>
@@ -53,8 +53,8 @@
 
 | 方向 | 仓库 |
 |---|---|
-| AI 应用 | [从零写 GPT](https://github.com/simonshi-stu/neetcode-gpt) |
-| 研究 | [LLM 用户模拟](https://github.com/simonshi-stu/llm-user-simulation-agent) · [独立评测工具](https://github.com/simonshi-stu/amazon-instruments-evaluation-agent) |
+| AI 应用 | [Agent 演进：ELIZA → ReAct → 记忆反思](https://github.com/simonshi-stu/agent-evolution) · [从零写 GPT](https://github.com/simonshi-stu/neetcode-gpt) |
+| 研究 | [LLM 用户模拟与独立评测](https://github.com/simonshi-stu/llm-user-simulation-agent) |
 | 后端系统 | [Commerce Ledger](https://github.com/simonshi-stu/commerce-ledger) · [酒店分房实验台](https://github.com/simonshi-stu/hotel-reservation-lab) |
 | 数据 | [UIUC 课程数据看板](https://github.com/simonshi-stu/University-Assistant-Retention) · [订单与退款数据湖](https://github.com/simonshi-stu/order-refund-lakehouse) |
 

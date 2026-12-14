@@ -24,14 +24,14 @@ Here are the five steps one of those projects actually went through.
     <td width="50%" valign="top">
       <a href="https://simonshi-stu.github.io/database-learning-lab/"><img src="./assets/shots/database-learning-lab.jpg" alt="Database Learning Lab home page"/></a>
       <b><a href="https://simonshi-stu.github.io/database-learning-lab/">Database Learning Lab</a></b><br/>
-      A 45-level interactive course on SQL, transactions, concurrency and indexes.
+      A 45-level interactive course on SQL, transactions, concurrency and indexes; the first 15 levels run online.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://simonshi-stu.github.io/leetcode-hot100-visual-guide/"><img src="./assets/shots/leetcode-hot100-visual-guide.jpg" alt="Algorithms, Illustrated home page"/></a>
       <b><a href="https://simonshi-stu.github.io/leetcode-hot100-visual-guide/">Algorithms, Illustrated</a></b><br/>
-      Step-through walkthroughs for 88 LeetCode Hot 100 problems, 866 state frames.
+      Step-through walkthroughs for all 100 LeetCode Hot 100 problems, each with my own accepted code and a complexity analysis.
     </td>
     <td width="50%" valign="top">
       <a href="https://simonshi-stu.github.io/openchamber-application-hud/"><img src="./assets/shots/openchamber-application-hud.jpg" alt="OpenChamber Application HUD page"/></a>
@@ -53,8 +53,8 @@ Here are the five steps one of those projects actually went through.
 
 | Area | Repositories |
 |---|---|
-| AI applications | [GPT from scratch](https://github.com/simonshi-stu/neetcode-gpt) |
-| Research | [LLM user simulation](https://github.com/simonshi-stu/llm-user-simulation-agent) · [Independent evaluation tools](https://github.com/simonshi-stu/amazon-instruments-evaluation-agent) |
+| AI applications | [Agent evolution: ELIZA → ReAct → memory and reflection](https://github.com/simonshi-stu/agent-evolution) · [GPT from scratch](https://github.com/simonshi-stu/neetcode-gpt) |
+| Research | [LLM user simulation and independent evaluation](https://github.com/simonshi-stu/llm-user-simulation-agent) |
 | Backend | [Commerce Ledger](https://github.com/simonshi-stu/commerce-ledger) · [Hotel Reservation Lab](https://github.com/simonshi-stu/hotel-reservation-lab) |
 | Data | [UIUC course data dashboard](https://github.com/simonshi-stu/University-Assistant-Retention) · [Order & refund lakehouse](https://github.com/simonshi-stu/order-refund-lakehouse) |
 
