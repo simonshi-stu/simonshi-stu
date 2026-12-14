@@ -53,7 +53,7 @@
 
 | 方向 | 仓库 |
 |---|---|
-| AI 应用 | [Agent 演进：ELIZA → ReAct → 记忆反思](https://github.com/simonshi-stu/agent-evolution) · [从零写 GPT](https://github.com/simonshi-stu/neetcode-gpt) |
+| AI 应用 | [订单运营助手 Agent：DeepSeek 工具调用 + 59 题评测](https://github.com/simonshi-stu/order-ops-agent) · [Agent 演进：ELIZA → ReAct → 记忆反思](https://github.com/simonshi-stu/agent-evolution) · [从零写 GPT](https://github.com/simonshi-stu/neetcode-gpt) |
 | 研究 | [LLM 用户模拟与独立评测](https://github.com/simonshi-stu/llm-user-simulation-agent) |
 | 后端系统 | [Commerce Ledger](https://github.com/simonshi-stu/commerce-ledger) · [酒店分房实验台](https://github.com/simonshi-stu/hotel-reservation-lab) |
 | 数据 | [UIUC 课程数据看板](https://github.com/simonshi-stu/University-Assistant-Retention) · [订单与退款数据湖](https://github.com/simonshi-stu/order-refund-lakehouse) |

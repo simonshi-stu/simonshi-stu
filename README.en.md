@@ -53,7 +53,7 @@ Here are the five steps one of those projects actually went through.
 
 | Area | Repositories |
 |---|---|
-| AI applications | [Agent evolution: ELIZA → ReAct → memory and reflection](https://github.com/simonshi-stu/agent-evolution) · [GPT from scratch](https://github.com/simonshi-stu/neetcode-gpt) |
+| AI applications | [Order ops agent: DeepSeek tool calling + 59-question eval](https://github.com/simonshi-stu/order-ops-agent) · [Agent evolution: ELIZA → ReAct → memory and reflection](https://github.com/simonshi-stu/agent-evolution) · [GPT from scratch](https://github.com/simonshi-stu/neetcode-gpt) |
 | Research | [LLM user simulation and independent evaluation](https://github.com/simonshi-stu/llm-user-simulation-agent) |
 | Backend | [Commerce Ledger](https://github.com/simonshi-stu/commerce-ledger) · [Hotel Reservation Lab](https://github.com/simonshi-stu/hotel-reservation-lab) |
 | Data | [UIUC course data dashboard](https://github.com/simonshi-stu/University-Assistant-Retention) · [Order & refund lakehouse](https://github.com/simonshi-stu/order-refund-lakehouse) |
